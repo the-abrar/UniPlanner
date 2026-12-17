@@ -1,0 +1,6 @@
+{
+  "name": "Uni Planner",
+  "description": "University student planner with warm pastel editorial design, deadlines, focus timer, subjects, study tools, OUSL university updates, and Moodle LMS calendar sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
